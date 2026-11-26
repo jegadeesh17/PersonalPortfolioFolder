@@ -1,0 +1,77 @@
+.experience {
+  padding: 96px 28px;
+}
+
+.experience-card {
+  display: flex;
+  gap: 24px;
+  padding: 32px;
+}
+
+.experience-badge {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  background: var(--accent-bg);
+  border: 1px solid rgba(13, 148, 136, 0.2);
+  border-radius: 14px;
+}
+
+.experience-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.experience-top-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.experience-top-row h3 {
+  font-size: 1.15rem;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.experience-duration {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.experience-client {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+.experience-highlights {
+  margin: 16px 0;
+  padding-left: 20px;
+  color: var(--text-main);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.experience-highlights li + li {
+  margin-top: 6px;
+}
+
+@media (max-width: 640px) {
+  .experience {
+    padding: 72px 24px;
+  }
+
+  .experience-card {
+    flex-direction: column;
+    padding: 24px;
+  }
+}

@@ -10,25 +10,25 @@ const Hero = () => {
           <h1>Jegadeesh D</h1>
           <h2 className="role">AI Engineer · Agents, RAG & Evaluation</h2>
           <p className="bio">
-            AI Engineer building tool-using research agents, hybrid RAG pipelines, and evaluation harnesses with Python, FastAPI, and TypeScript/React. Focused on deterministic schemas, test-driven engineering (660 automated pytest tests across 4 projects), and measured LLM and retrieval quality (RAGAS, reference-labelled benchmarks).
+            AI Engineer building tool-using agents, hybrid RAG pipelines, and evaluation harnesses with Python, FastAPI, and TypeScript/React. Delivered a paid offline billing app to a retail client; Top 10 finalist at Hack4Pashudhan 2026. Focused on deterministic schemas, tested code, and measured LLM and retrieval quality (RAGAS, labelled benchmarks).
           </p>
 
           <div className="hero-stats">
-            <div className="stat-item">
-              <span className="stat-value">660</span>
-              <span className="stat-label">Automated Tests (4 Flagships)</span>
-            </div>
             <div className="stat-item">
               <span className="stat-value">17/20</span>
               <span className="stat-label">Agent Verdicts Correct (Reference Set)</span>
             </div>
             <div className="stat-item">
-              <span className="stat-value">0.788</span>
-              <span className="stat-label">RAGAS Faithfulness (Hybrid RAG)</span>
+              <span className="stat-value">0.91</span>
+              <span className="stat-label">CVE Reachability Precision (Labelled Eval)</span>
             </div>
             <div className="stat-item">
-              <span className="stat-value">11</span>
-              <span className="stat-label">Engineered Systems</span>
+              <span className="stat-value">Top 10</span>
+              <span className="stat-label">Hack4Pashudhan 2026 Finalist</span>
+            </div>
+            <div className="stat-item">
+              <span className="stat-value">9</span>
+              <span className="stat-label">Projects Shown</span>
             </div>
           </div>
 

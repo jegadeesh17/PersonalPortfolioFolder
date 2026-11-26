@@ -7,7 +7,7 @@ Live site: https://jegadeesh-portfolio.vercel.app/
 ## Features
 
 - **Projects:** cards with screenshots, results and links to each repository and live demo.
-- **Sections:** hero, skills, education, certifications and contact.
+- **Sections:** hero, skills, projects, experience, hackathons, education, certifications and contact.
 - **Resume:** a downloadable PDF served from `public/resume.pdf`.
 - **Certificates:** PDF certificates in `public/certificates/`, with `convert_certs.py` to render their first pages as images.
 
